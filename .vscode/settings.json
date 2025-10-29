@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "hw_stm32f103.h": "c",
+        "modullinklist.h": "c"
+    },
+    "makefile.configureOnOpen": false
+}
